@@ -9,7 +9,7 @@
   <a href="https://hamza-mzn.github.io/"><img src="https://img.shields.io/badge/Portfolio-hamza--mzn.github.io-1a5276?style=flat" alt="Portfolio"/></a>
   <a href="https://www.linkedin.com/in/hamza-mezzene/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <a href="mailto:mezzenehamza@gmail.com"><img src="https://img.shields.io/badge/E--mail-D14836?style=flat&logo=gmail&logoColor=white" alt="E-mail"/></a>
-  <img src="https://img.shields.io/badge/Recherche-Stage_PFA_%C3%A9t%C3%A9_2027-2ea44f?style=flat" alt="Recherche stage PFA été 2027"/>
+  <img src="https://img.shields.io/badge/Recherche-Stage_assistant_ing%C3%A9nieur_%C3%A9t%C3%A9_2027-2ea44f?style=flat" alt="Recherche stage assistant ingénieur été 2027"/>
   <img src="https://img.shields.io/badge/Rabat-Maroc-1f3864?style=flat" alt="Rabat, Maroc"/>
 </p>
 
@@ -17,7 +17,7 @@
 
 ## 🔍 En ce moment
 
-Je recherche un **stage PFA de 2 mois en cybersécurité, à partir du 1er juin 2027** — SOC / blue team, tests d'intrusion ou sécurité réseau.
+Je recherche un **stage assistant ingénieur (PFA) de 2 mois en cybersécurité, à partir du 1er juin 2027** — SOC / blue team, tests d'intrusion ou sécurité réseau.
 CV en [français](https://hamza-mzn.github.io/CV_Hamza_Mezzene_ING4_Cyber_2027.pdf) et en [anglais](https://hamza-mzn.github.io/CV_Hamza_Mezzene_ING4_Cyber_2027_EN.pdf) · [LinkedIn](https://www.linkedin.com/in/hamza-mezzene/) · [e-mail](mailto:mezzenehamza@gmail.com)
 
 ## 📁 Projets phares
